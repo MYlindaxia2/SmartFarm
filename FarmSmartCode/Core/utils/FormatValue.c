@@ -4,6 +4,7 @@
 #include "FormatValue.h"
 #include <stdio.h>
 
+// 将浮点数转化为整数部分和小数部分
 void FormatValue(float v, int *p_int, int *p_frac) {
     int negative = (v < 0.0f);
     float a = negative ? -v : v;
@@ -19,6 +20,7 @@ void FormatValue(float v, int *p_int, int *p_frac) {
     }
 }
 
+// 将温度字符串乘以10倍并转化为整数（一位浮点数乘以10为整数）
 int32_t StringToTempX10(const char* str) {
     int32_t val = 0;
     uint8_t is_decimal = 0;

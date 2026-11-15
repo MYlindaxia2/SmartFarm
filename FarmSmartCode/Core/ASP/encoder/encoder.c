@@ -1,4 +1,4 @@
-//
+// 旋转编码器模块
 // Created by MYlin on 2026/10/15.
 //
 
@@ -45,6 +45,7 @@ KnobEvent Knob_isRotating(void) {
     }else if (counter < COUNTER_INIT_VALUE) {
         direction = KNOB_LEFT;
     }
+    // 这里代码重复，可以使用上面现有代码
     if (HAL_GPIO_ReadPin(ENV_KEY_GPIO_Port, ENV_KEY_Pin) == GPIO_PIN_RESET) {
         osDelay(20);
         if (HAL_GPIO_ReadPin(ENV_KEY_GPIO_Port, ENV_KEY_Pin) == GPIO_PIN_RESET) {
