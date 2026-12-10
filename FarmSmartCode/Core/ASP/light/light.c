@@ -8,7 +8,6 @@
 
 #define BH1750_WRITE_ADDR  0x46
 #define BH1750_READ_ADDR   0x47
-
 #define BH1750_POWER_ON        0x01
 #define BH1750_CONT_H_RES      0x10
 #define BH1750_ONE_TIME_H_RES  0x20

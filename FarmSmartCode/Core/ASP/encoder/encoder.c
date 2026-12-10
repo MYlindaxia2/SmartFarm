@@ -3,17 +3,16 @@
 //
 
 #include "./encoder.h"
-
 #include "cmsis_os2.h"
 #include "tim.h"
 
 #define COUNTER_INIT_VALUE (65535/2)
 
-void Knob_SetCounter(void) {
+static void Knob_SetCounter(void) {
     __HAL_TIM_SET_COUNTER(&htim1, COUNTER_INIT_VALUE);
 }
 
-uint32_t Knob_GetCounter(void) {
+static uint32_t Knob_GetCounter(void) {
     return __HAL_TIM_GET_COUNTER(&htim1);
 }
 

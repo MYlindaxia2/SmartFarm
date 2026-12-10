@@ -112,7 +112,7 @@ const osMutexAttr_t I2C_Bus_Mutex_attributes = {
 /* Private function prototypes -----------------------------------------------*/
 /* USER CODE BEGIN FunctionPrototypes */
 void ShowScreen(void) {
-    OLED_PrintString(0,0,(char*)"Show:");
+    OLED_PrintString(0,0,(char*)"当前土壤参数:");
     OLED_PrintString(0,1,temperatureText);
     OLED_PrintString(0, 2, humidityText);
     OLED_PrintString(0,3, luxText);
